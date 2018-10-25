@@ -4,16 +4,16 @@ Pending a formal brand- and domain names of the planned product range of low-cos
 
 # 1-Wire
 
-* Products and features
-* Cables, connectors and pinouts
+* [[1-Wire Products and features]]
+* [[1-Wire Cables, connectors and pinouts]]
 
 # I2C (TWI)
 
-* Products and features
-* Cables, connectors and pinouts
+* [[I2C Products and features
+* [[I2C Cables, connectors and pinouts
 
 # LIN Bus
 
-* Products and features
-* Cables, connectors and pinouts
+* [[I2C Products and features
+* [[I2C Cables, connectors and pinouts
 
