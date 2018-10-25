@@ -9,3 +9,5 @@ At the bottom of the page, I have included links to valuable resources on cablin
 
 * [A Guide to the 1WRJ45 Standard](http://www.opencircuits.com/images/a/a3/A_Guide_to_the_1WRJ45_Standard.pdf) is a comprehensive guide and recommendation for the use of RJ11/RJ12 and RJ45 on 1-Wire networks
 * [DESIGN GUIDE – INTRODUCTION TO 1-WIRE NETWORK ISSUES](http://dutta.csc.ncsu.edu/iot_spring17/wrap/1-Wire-Design%20Guide%20v1.0.pdf) comprehensive guide to 1-Wire network wiring and electrical signals
+* [1-Wire Application Guide (midon design)](http://www.midondesign.com/Documents/1-WireApplicationGuide103.pdf)
+* [1-Wire® Extended Network Standard (MAXIM APPLICATION NOTE 3925)](https://www.maximintegrated.com/en/app-notes/index.mvp/id/3925)
