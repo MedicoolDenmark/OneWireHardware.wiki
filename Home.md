@@ -4,7 +4,7 @@ This repository will contain all documentation on a planned range of low cost ne
 
 # 1-Wire
 
-* [[Planned products]]
+* [[1-Wire Planned Products]]
 * [[1-Wire Cables, connectors and pinouts]]
 
 # I2C (TWI)
