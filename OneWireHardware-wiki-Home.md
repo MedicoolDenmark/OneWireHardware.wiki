@@ -1,6 +1,6 @@
 # Welcome to the OneWireHardware wiki!
 
-Pending a formal brand and domain names of the planned product range, this documentation will refer to OneWireHardware, even though plans are in place for two-wire (I2C) as well as LIN bus variants of many of the product offerings.
+Pending a formal brand- and domain names of the planned product range of low-cost network devices, sensors, controllers and adapters, this documentation will refer to _OneWireHardware_, even though plans are in place for two-wire (I2C) as well as LIN bus variants of many of the product offerings.
 
 # 1-Wire
 
