@@ -7,7 +7,7 @@ At [References section](#References) of this page, I have included links to valu
 
 # References
 
-* [A Guide to the 1WRJ45 Standard](http://www.opencircuits.com/images/a/a3/A_Guide_to_the_1WRJ45_Standard.pdf) is a comprehensive guide and recommendation for the use of RJ11/RJ12 and RJ45 on 1-Wire networks
-* [DESIGN GUIDE – INTRODUCTION TO 1-WIRE NETWORK ISSUES](http://dutta.csc.ncsu.edu/iot_spring17/wrap/1-Wire-Design%20Guide%20v1.0.pdf) comprehensive guide to 1-Wire network wiring and electrical signals
-* [1-Wire Application Guide (midon design)](http://www.midondesign.com/Documents/1-WireApplicationGuide103.pdf)
-* [1-Wire® Extended Network Standard (MAXIM APPLICATION NOTE 3925)](https://www.maximintegrated.com/en/app-notes/index.mvp/id/3925)
+* [A Guide to the 1WRJ45 Standard (www.1wire.org, 2004, 5 pages)](http://www.opencircuits.com/images/a/a3/A_Guide_to_the_1WRJ45_Standard.pdf) is a comprehensive guide and recommendation for the use of RJ11/RJ12 and RJ45 on 1-Wire networks
+* [A design guide for the layman: understanding, designing and building MicroLan (1-Wire) networks (2004, 95 pages)](http://dutta.csc.ncsu.edu/iot_spring17/wrap/1-Wire-Design%20Guide%20v1.0.pdf) comprehensive guide to 1-Wire network wiring and electrical signals
+* [1-Wire® Extended Network Standard (MAXIM APP3925, 2006, 5 pages)](https://pdfserv.maximintegrated.com/en/an/AN3925.pdf)
+* [1-Wire Application Guide (midon design, 2009)](http://www.midondesign.com/Documents/1-WireApplicationGuide103.pdf)
