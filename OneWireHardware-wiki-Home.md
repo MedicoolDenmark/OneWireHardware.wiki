@@ -9,11 +9,11 @@ Pending a formal brand- and domain names of the planned product range of low-cos
 
 # I2C (TWI)
 
-* [[I2C Products and features
-* [[I2C Cables, connectors and pinouts
+* [[I2C Products and features]]
+* [[I2C Cables, connectors and pinouts]]
 
 # LIN Bus
 
-* [[I2C Products and features
-* [[I2C Cables, connectors and pinouts
+* [[I2C Products and features]]
+* [[I2C Cables, connectors and pinouts]]
 
