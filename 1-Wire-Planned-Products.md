@@ -19,6 +19,7 @@ compatible devices)
   * Single wire Hygrometer (Humidity) and Temperature Sensors ([DHT11/DHT22/AM2302 and compatible](http://www.kandrsmith.org/RJS/Misc/Hygrometers/calib_many.html))
 * Other interfaces
   * EEPROM Storage (1024 bytes in xx pages)
+    TI have published a design note using an MSP430 FRAM device for 1-wire EEPROM emulation: [Memory Emulation Using 1-Wire® Communication Protocol](http://www.ti.com/lit/ug/tidual9a/tidual9a.pdf)
   * RTC Real Time Clock with battery back up
 
 The 1-Wire I/O Slave devices have these features:
