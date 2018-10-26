@@ -12,8 +12,11 @@ compatible devices)
 * Inputs
   * Digital inputs (0V .. 5V) with high and low alarms
   * Analog inputs (0V .. 5V) with high and low alarms
-  * Pulse Counters (anemometers etc)
+  * Pulse Counters/Timers (anemometers etc)
+    Providing information about number of pulses, average/minimum/maximum pulse period and duration
   * Single wire Hygrometer (Humidity) and Temperature Sensors ([DHT11/DHT22/AM2302 and compatible](http://www.kandrsmith.org/RJS/Misc/Hygrometers/calib_many.html))
+* EEPROM Storage (1024 bytes in xx pages)
+* RTC Real Time Clock with battery back up
 
 The 1-Wire I/O Slave devices all have these features:
 * Supplied as a complete plug-and-play product in an enclosure with wall-mounts
@@ -25,15 +28,18 @@ The 1-Wire I/O Slave devices all have these features:
   * 1-Wire bus status
   * Status of each I/O port
 * Reset button
-* Internal 6-pin ICSP connector for firmware update
+* Internal 6-pin ICSP pin header for firmware update
+* Inputs, outputs and storage is implemented using a command API that is compatible with existing 1-Wire Slave devices, where possible. This allows existing device drivers to be used, reducing the development effort by an order of magnitude
 
 # 1-Wire Protocol Converters, Adapters, Bridges, Hubs, Switches
 
 * USB (Serial) to 1-wire Master Adapter
   Supporting a simple, terminal-like ASCII protocol for controlling and querying 1-Wire slaves. Can be used for testing, debugging or even automated control of 1-Wire slaves.
-* 1-Wire Switch/Hub
+* 1-Wire Switch (Hub)
   Providing similar functionality to 1-Wire switches/hubs based on the [discontinued](https://www.maximintegrated.com/en/app-notes/index.mvp/id/4930) [Maxim DS2409 MicroLAN Coupler](https://datasheets.maximintegrated.com/en/ds/DS2409.pdf)
-  * [SIMAT Electronic Projects 1-Wire Hub](http://www.simat.org.uk/1whubv3.html)  
+  * [SIMAT Electronic Projects 1-Wire Hub](http://www.simat.org.uk/1wirehub.html)
+  * [SIMAT Electronic Projects 1-Wire Hub version 3](http://www.simat.org.uk/1whubv3.html) 
+  * [OWFS Hubs](http://owfs.org/index.php?page=hubs) 
 * 1-Wire to I2C (TWI) gateway
   Allows a 1-Wire master to control I2C Slave devices. Provides the ability to control I2C devices (sensors, AD converters etc) located far away from a (1-Wire Master) host.
 * I2C (TWI) to 1-Wire gateway
