@@ -1,9 +1,8 @@
 This page details currently planned networking products for 1-Wire networks
 
-# 1-Wire Infrastructure products
-
 # 1-Wire Slave devices
 
+## I/O Devices
 * One or more 1-Wire I/O Slave devices providing one or more of each of the following ports:
   * Digital outputs (Open Drain, Half Bridge or full H-Bridge)
   * Digital outputs with PWM control, for driving LEDs, DC motors, Servo motors, Heating elements etc
@@ -23,13 +22,14 @@ The 1-Wire I/O Slaves devices are supplied with:
   * 1-Wire bus status
   * Status of each I/O port
 
-# 1-Wire protocol adapters and bridges
+## 1-Wire protocol adapters and bridges
 
 * USB (Serial) to 1-wire Master Adapter
   Supporting a simple, terminal-like ASCII protocol for controlling and querying 1-Wire slaves. Can be used for testing, debugging or even automated control of 1-Wire slaves.
 * 1-Wire Switch/Hub
-  Providing similar functionality to 1-Wire switches/hubs based on the ([discontinued](https://www.maximintegrated.com/en/app-notes/index.mvp/id/4930)) [Maxim DS2409 MicroLAN Coupler](https://datasheets.maximintegrated.com/en/ds/DS2409.pdf)
+  Providing similar functionality to 1-Wire switches/hubs based on the [discontinued](https://www.maximintegrated.com/en/app-notes/index.mvp/id/4930) [Maxim DS2409 MicroLAN Coupler](https://datasheets.maximintegrated.com/en/ds/DS2409.pdf)
   * [SIMAT Electronic Projects 1-Wire Hub](http://www.simat.org.uk/1whubv3.html)
+  
 
 # 1-Wire Prototyping and testing
 
