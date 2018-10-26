@@ -6,7 +6,9 @@ This repository contains documentation on a planned range of low cost networking
 * [I2C (TWI)](https://www.i2c-bus.org/alternatives/)
 * [LIN bus](https://en.wikipedia.org/wiki/Local_Interconnect_Network)
 
-# Software Libraries for [[1-Wire Slave emulation]]
+# Software Emulation of 1-Wire Slaves
+
+A number of implementations exist for [[Software Emulation of 1-Wire Slave devices]]
 
 # 1-Wire devices
 
