@@ -1,6 +1,6 @@
 This page details currently planned networking products for 1-Wire networks
 
-# 1-Wire I/O Slave Devices (Sensors and Actuators)
+# __1-Wire I/O Slave Devices (Sensors and Actuators)__
 
 A range of 1-Wire I/O Slave devices providing one or more of each of the following I/O ports:
 * Outputs
@@ -44,23 +44,26 @@ The 1-Wire I/O Slave devices have these features:
 
 # 1-Wire Protocol Converters, Adapters, Bridges, Hubs, Switches
 
-* USB (Serial) to 1-wire Master Adapter
+* __USB (Serial) to 1-wire Master Adapter__  
   Supporting a simple, terminal-like ASCII protocol for controlling and querying 1-Wire slaves. Can be used for testing, debugging or even automated control of 1-Wire slaves.
-* 1-Wire Switch (Hub)
+* __1-Wire Switch (Hub)__  
   Providing similar functionality to 1-Wire switches/hubs based on the [discontinued](https://www.maximintegrated.com/en/app-notes/index.mvp/id/4930) [Maxim DS2409 MicroLAN Coupler](https://datasheets.maximintegrated.com/en/ds/DS2409.pdf)
   * [SIMAT Electronic Projects 1-Wire Hub](http://www.simat.org.uk/1wirehub.html)
   * [SIMAT Electronic Projects 1-Wire Hub version 3](http://www.simat.org.uk/1whubv3.html) 
   * [OWFS Hubs](http://owfs.org/index.php?page=hubs) 
-* 1-Wire to I2C (TWI) gateway
+* __1-Wire to I2C (TWI) gateway__  
   Allows a 1-Wire master to control I2C Slave devices. Provides the ability to control I2C devices (sensors, AD converters etc) located far away from a (1-Wire Master) host.
-* I2C (TWI) to 1-Wire gateway
+* __I2C (TWI) to 1-Wire gateway__  
   Allows an I2C master to control 1-Wire slave devices
+* __Galvanically Isolated 1-Wire bridge__  
+  Possibly using the [ISO154x Low-Power Bidirectional I2C Isolators](http://www.ti.com/lit/ds/symlink/iso1541.pdf)
+  Probably made available on one downstream port in the _1-Wire Switch (Hub)_
 
 # 1-Wire Prototyping and testing
 
-* RJ12/RJ45 breakout PCB
+* __RJ12/RJ45 breakout PCB__
   * [RJ12 socket dimensions](https://www.futurlec.com/Pictures/MODS6W4W.gif)
   * [RJ45 socket dimensions](https://www.futurlec.com/Pictures/MODS8W8W.gif)
-* 1-Wire Prototyping module.
+* __1-Wire Prototyping module__
   A PCB with room for RJ12/RJ45 connector, ESD protection circuits, DC input socket Jack (5.5/2.1 mm), Micro-USB socket, 5V/3.3V regulator and a large prototyping area for thru-hole and SMD devices.
-* Enclosure for 1-Wire Prototyping PCB
+* __Enclosure for 1-Wire Prototyping PCB__
