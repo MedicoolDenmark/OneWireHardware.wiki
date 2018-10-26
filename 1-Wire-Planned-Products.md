@@ -1,6 +1,6 @@
 This page details currently planned networking products for 1-Wire networks
 
-# 1-Wire I/O Slave Devices
+# 1-Wire I/O Slave Devices (Sensors and Actuators)
 
 A range of 1-Wire I/O Slave devices providing one or more of each of the following I/O ports:
 * Outputs
@@ -29,7 +29,14 @@ The 1-Wire I/O Slave devices all have these features:
   * Status of each I/O port
 * Reset button
 * Internal 6-pin ICSP pin header for firmware update
-* Inputs, outputs and storage is implemented using a command API that is compatible with existing 1-Wire Slave devices, where possible. This allows existing device drivers to be used, reducing the development effort by an order of magnitude
+* Inputs, outputs and storage is implemented by emulating command APIs of existing 1-Wire Slave devices, if possible. This allows existing device drivers to be used, reducing the development effort by an order of magnitude
+
+# 1-Wire remote display
+
+* An LCD display with backlighting, containing 20 x 4 or 16 x 2 ASCII characters
+* Backlighting can be controlled (and dimmed) from the 1-Wire host
+* Buzzer for getting attention
+* 4 tactile switches allowing user feedback (yes, no, alarm, cancel etc)
 
 # 1-Wire Protocol Converters, Adapters, Bridges, Hubs, Switches
 
