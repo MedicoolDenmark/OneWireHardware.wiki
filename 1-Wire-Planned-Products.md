@@ -64,6 +64,6 @@ The 1-Wire I/O Slave devices have these features:
 * __RJ12/RJ45 breakout PCB__
   * [RJ12 socket dimensions](https://www.futurlec.com/Pictures/MODS6W4W.gif)
   * [RJ45 socket dimensions](https://www.futurlec.com/Pictures/MODS8W8W.gif)
-* __1-Wire Prototyping module__
+* __1-Wire Prototyping module__  
   A PCB with room for RJ12/RJ45 connector, ESD protection circuits, DC input socket Jack (5.5/2.1 mm), Micro-USB socket, 5V/3.3V regulator and a large prototyping area for thru-hole and SMD devices.
 * __Enclosure for 1-Wire Prototyping PCB__
