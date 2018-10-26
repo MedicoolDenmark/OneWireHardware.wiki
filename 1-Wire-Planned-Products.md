@@ -6,20 +6,22 @@ A range of 1-Wire I/O Slave devices providing one or more of each of the followi
 * Outputs
   * Digital outputs (Open Drain, Half Bridge or full H-Bridge)
   * Digital outputs with galvanic isolation (SPDT/DPDT Relay)
-  * Digital outputs with PWM control, for driving LEDs, DC motors, Servo motors, Heating elements etc
+  * Digital outputs with PWM control, for driving LEDs, DC motors, Servo motors, Heaters etc
     Full control of: PWM period, pulse-with or duty cycle, transitions from one pulse with or duty cycle to another.
   * Single wire [RGB LED Strip Light](https://en.wikipedia.org/wiki/LED_strip_light) controller, supporting [WS2812] (https://cdn-shop.adafruit.com/datasheets/WS2812.pdf), [Neopixel](https://www.adafruit.com/category/168) and 
 compatible devices)
+  * Buzzer (with tone control: constant, period and intermittent sound. Single or dual frequency)
 * Inputs
   * Digital inputs (0V .. 5V) with high and low alarms
   * Analog inputs (0V .. 5V) with high and low alarms
   * Pulse Counters/Timers (anemometers etc)
     Providing information about number of pulses, average/minimum/maximum pulse period and duration
   * Single wire Hygrometer (Humidity) and Temperature Sensors ([DHT11/DHT22/AM2302 and compatible](http://www.kandrsmith.org/RJS/Misc/Hygrometers/calib_many.html))
-* EEPROM Storage (1024 bytes in xx pages)
-* RTC Real Time Clock with battery back up
+* Other interfaces
+  * EEPROM Storage (1024 bytes in xx pages)
+  * RTC Real Time Clock with battery back up
 
-The 1-Wire I/O Slave devices all have these features:
+The 1-Wire I/O Slave devices have these features:
 * Supplied as a complete plug-and-play product in an enclosure with wall-mounts
 * All I/O ports are accessible via 5.08 mm (0.2") pitch plug-in terminal blocks
 * Power supply via the 1-Wire bus power line, or via DC socket (7-18V) or Micro-USB socket (5V)
