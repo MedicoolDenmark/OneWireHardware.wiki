@@ -11,7 +11,7 @@ This repository contains documentation on a planned range of low cost networking
 * A number of implementations exist for [[Software Emulation of 1-Wire Slave devices]]
 * [[Task Scheduler]] candidates
 * [[Other Libraries]]
-* [[Docygen]] code documentation
+* [Docygen](https://github.com/doxygen/doxygen) generated code documentation
 * [[Unit Testing]] framework candidates
 
 # 1-Wire devices
