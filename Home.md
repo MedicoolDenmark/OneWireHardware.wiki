@@ -9,7 +9,7 @@ This repository contains documentation on a planned range of low cost networking
 # Software Support
 
 * A number of implementations exist for [[Software Emulation of 1-Wire Slave devices]]
-* [[Task Scheduler candidates]]
+* [[Task Scheduler]] candidates
 * [[Other Libraries]]
 * [[Docygen]] code documentation
 * [[Unit Testing]] framework candidates
