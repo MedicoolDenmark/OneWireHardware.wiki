@@ -1,10 +1,10 @@
 Welcome to the OneWireHardware wiki!
 
-This repository will contain all documentation on a planned range of low cost networking devices for the following buses/networks:
-* 1-wire
-* MODBUS RS485
-* I2C (TWI)
-* LIN bus
+This repository contains documentation on a planned range of low cost networking devices for the following buses/networks:
+* [1-Wire](https://www.maximintegrated.com/en/app-notes/index.mvp/id/1796)
+* [RS485 Modbus](http://www.yoctopuce.com/EN/article/a-quick-tutorial-on-rs485-and-modbus)
+* [I2C (TWI)](https://www.i2c-bus.org/alternatives/)
+* [LIN bus](https://en.wikipedia.org/wiki/Local_Interconnect_Network)
 
 # 1-Wire
 
