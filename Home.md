@@ -6,17 +6,19 @@ This repository contains documentation on a planned range of low cost networking
 * [I2C (TWI)](https://www.i2c-bus.org/alternatives/)
 * [LIN bus](https://en.wikipedia.org/wiki/Local_Interconnect_Network)
 
-# 1-Wire
+# Software Libraries for [[1-Wire Slave emulation]]
+
+# 1-Wire devices
 
 * [[1-Wire Planned Products]]
 * [[1-Wire Cables, connectors and pinouts]]
 
-# I2C (TWI)
+# I2C (TWI) devices
 
 TBD
 
-# MODBUS RS485
+# MODBUS over RS485 devices
 
-# LIN Bus
+# LIN bus devices
 
 TBD
