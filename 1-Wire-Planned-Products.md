@@ -5,7 +5,7 @@ This page details currently planned networking products for 1-Wire networks
 A range of 1-Wire I/O Slave devices providing one or more of each of the following I/O ports:
 * Outputs
   * Digital outputs (Open Drain, Half Bridge or full H-Bridge)
-
+  * Digital outputs with galvanic isolation (SPDT/DPDT Relay)
   * Digital outputs with PWM control, for driving LEDs, DC motors, Servo motors, Heating elements etc
     Full control of: PWM period, pulse-with or duty cycle, transitions from one pulse with or duty cycle to another.
   * Single wire [RGB LED Strip Light](https://en.wikipedia.org/wiki/LED_strip_light) controller, supporting [WS2812] (https://cdn-shop.adafruit.com/datasheets/WS2812.pdf), [Neopixel](https://www.adafruit.com/category/168) and 
