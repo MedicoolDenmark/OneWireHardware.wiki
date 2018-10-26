@@ -31,11 +31,11 @@ The 1-Wire I/O Slave devices all have these features:
 * Internal 6-pin ICSP pin header for firmware update
 * Inputs, outputs and storage is implemented by emulating command APIs of existing 1-Wire Slave devices, if possible. This allows existing device drivers to be used, reducing the development effort by an order of magnitude
 
-# 1-Wire remote display
+# 1-Wire HMI (Human Machine Interface) module (Display, Buzzer and Buttons)
 
 * An LCD display with backlighting, containing 20 x 4 or 16 x 2 ASCII characters
-* Backlighting can be controlled (and dimmed) from the 1-Wire host
-* Buzzer for getting attention
+* Backlighting can be controlled (on, off, flashing and dimming)
+* Buzzer for getting attention (Single-, constant- or periodic beep)
 * 4 tactile switches allowing user feedback (yes, no, alarm, cancel etc)
 
 # 1-Wire Protocol Converters, Adapters, Bridges, Hubs, Switches
