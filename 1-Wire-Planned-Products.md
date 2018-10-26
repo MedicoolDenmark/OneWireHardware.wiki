@@ -22,7 +22,7 @@ compatible devices)
     TI have published a design note using an MSP430 FRAM device for 1-wire EEPROM emulation: [Memory Emulation Using 1-Wire® Communication Protocol](http://www.ti.com/lit/ug/tidual9a/tidual9a.pdf)
   * RTC Real Time Clock with battery back up
 
-The 1-Wire I/O Slave devices have these features:
+The 1-Wire I/O Slave devices will potentially have all these features:
 * Supplied as a complete plug-and-play product in an enclosure with wall-mounts
 * All I/O ports are accessible via 5.08 mm (0.2") pitch plug-in terminal blocks
 * Power supply via the 1-Wire bus power line, or via DC socket (7-18V) or Micro-USB socket (5V)
