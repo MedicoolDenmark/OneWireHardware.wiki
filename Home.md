@@ -1,7 +1,12 @@
-Welcome to the OneWireHardware wiki!
+# Welcome to the OneWireHardware wiki!
 
-This repository contains documentation on a planned range of low cost networking devices for the following buses/networks:
-* [1-Wire](https://www.maximintegrated.com/en/app-notes/index.mvp/id/1796)
+This repository contains documentation on a planned range of low cost networking devices for [1-Wire](https://www.maximintegrated.com/en/app-notes/index.mvp/id/1796) networks.
+
+## Supporting other network types
+
+The hardware design allows Slave device hardware to be adapted to work as slaves on other (similar) network types via a small network adapter PCB that includes a connector (pin header, Modular (RJ), screw terminal block or similar) to the network wiring. It should be noted, however, that a change of network connection hardware would also require a change to the firmware to support the network protocol.
+
+Network adapters for these networks are being considered.
 * [RS485 Modbus](http://www.yoctopuce.com/EN/article/a-quick-tutorial-on-rs485-and-modbus)
 * [I2C (TWI)](https://www.i2c-bus.org/alternatives/)
 * [LIN bus](https://en.wikipedia.org/wiki/Local_Interconnect_Network)
