@@ -18,10 +18,5 @@ Network adapters for these networks are being considered.
 * [[1-Wire Reference Documentation]]
 * [[1-Wire Software Support]]
 
-* A number of implementations exist for [[Software Emulation of 1-Wire Slave devices]]
-* [[Task Scheduler]] candidates
-* [[Other Libraries]]
-* [Docygen](https://github.com/doxygen/doxygen) generated code documentation
-* [[Unit Testing]] framework candidates
 
 
