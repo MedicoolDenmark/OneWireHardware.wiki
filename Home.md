@@ -1,6 +1,15 @@
 # Welcome to the OneWireHardware wiki!
 
-This repository contains documentation on a planned range of low cost networking devices for [1-Wire](https://www.maximintegrated.com/en/app-notes/index.mvp/id/1796) networks.
+This repository contains documentation on a planned range of low cost networking devices for [1-Wire](https://www.maximintegrated.com/en/app-notes/index.mvp/id/1796) networks, and the associated firmware and software drivers.
+
+The network devices (modules, slaves, routers/switches/hubs, repeaters) are typically built around standard (mostly Maxim and TI) [1-Wire ICs](https://www.maximintegrated.com/en/pl_list.cfm/filter/21), or around a general-purpose Micro Controller Unit (MCU). The ubiquitous nature of the AVR series of MCUs, and its popularity in the "tinkering" community, using "Arduino", as well as the wide availability of software development tools, software libraries and -drivers, is the reason for choosing MCUs from this series. Two specific MCU models are currently in play for use in networking devices:
+
+* [ATtiny402](http://www.microchip.com/wwwproducts/ATTINY402)  
+  8-pin package, providing up to 5 general purpose I/O channels.  
+  Running at up to 20MHz, providing 4kB Flash, 256B SRAM and 128B EEPROM.  
+* [ATmega328PB](http://www.microchip.com/wwwproducts/ATmega328PB)  
+  32-pin package, providing up to 27 general-purpose I/O channels.  
+  Running at up to 20MHz, providing 32kB Flash, 2kB SRAM and 1kB EEPROM.
 
 ## Supporting other network types
 
