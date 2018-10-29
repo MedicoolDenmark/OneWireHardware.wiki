@@ -2,7 +2,7 @@
 
 This repository contains documentation on a planned range of low cost networking devices for [1-Wire](https://www.maximintegrated.com/en/app-notes/index.mvp/id/1796) networks, and the associated firmware and software drivers.
 
-The network devices (modules, slaves, routers/switches/hubs, repeaters) are typically built around standard (mostly from [Maxim](https://www.maximintegrated.com/en/pl_list.cfm/filter/21) and [TI](http://www.ti.com/sitesearch/docs/universalsearch.tsp?searchTerm=1-wire #linkId=2)) [1-Wire ICs], or around a general-purpose Micro Controller Unit (MCU). The ubiquitous nature of the AVR series of MCUs, and its popularity in the "tinkering" community, using "Arduino", as well as the wide availability of software development tools, software libraries and -drivers, is the reason for choosing MCUs from this series. Two specific MCU models are currently in play for use in networking devices:
+The network devices (modules, slaves, routers/switches/hubs, repeaters) are typically built around standard 1-Wire supporting ICs, typically from [Maxim](https://www.maximintegrated.com/en/pl_list.cfm/filter/21) and [Texas Instruments](http://www.ti.com/sitesearch/docs/universalsearch.tsp?searchTerm=1-wire), or around a general-purpose Micro Controller Unit (MCU). The ubiquitous nature of the AVR series of MCUs, and its popularity in the "tinkering" community, using "Arduino", as well as the wide availability of software development tools, software libraries and -drivers, is the reason for choosing MCUs from this series. Two specific MCU models are currently in play for use in networking devices:
 
 * [ATtiny402](http://www.microchip.com/wwwproducts/ATTINY402)  
   8-pin package, providing up to 5 general purpose I/O channels.  
