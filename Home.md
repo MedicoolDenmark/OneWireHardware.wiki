@@ -15,8 +15,8 @@ Network adapters for these networks are being considered.
 
 * [[1-Wire Planned Products]]
 * [[1-Wire Cables, connectors and pinouts]]
-* [[1-Wire Software Support]]
 * [[1-Wire Reference Documentation]]
+* [[Software Design and Libraries]]
 
 
 
