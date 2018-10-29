@@ -60,6 +60,9 @@ The 1-Wire I/O Slave devices will potentially have all these features:
   Possibly using the [ISO154x Low-Power Bidirectional I2C Isolators](http://www.ti.com/lit/ds/symlink/iso1541.pdf)
   Probably made available on one downstream port in the _1-Wire Switch (Hub)_
 
+# 1-Wire complex modules
+* __1-Wire PID Controller__
+
 # 1-Wire Prototyping and testing
 
 * __RJ12/RJ45 breakout PCB__
