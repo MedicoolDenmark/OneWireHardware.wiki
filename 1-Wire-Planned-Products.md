@@ -7,7 +7,8 @@ A range of 1-Wire I/O Slave devices providing one or more of each of the followi
   * Digital outputs (Open Drain, Half Bridge or full H-Bridge)
   * Digital outputs with galvanic isolation (SPDT/DPDT Relay)
   * Digital outputs with PWM control, for driving LEDs, DC motors, Servo motors, Heaters etc
-    Full control of: PWM period, pulse-with or duty cycle, transitions from one pulse with or duty cycle to another.
+    Full control of: PWM period, pulse-with or duty cycle, transitions from one pulse with or duty cycle to another.  
+    Possible output driver: [DRV8848 Dual H-Bridge Motor Driver](http://www.ti.com/lit/ds/symlink/drv8848.pdf) (20V, 2A, short circuit and temperature protected with alarm feedback).
   * Single wire [RGB LED Strip Light](https://en.wikipedia.org/wiki/LED_strip_light) controller, supporting [WS2812] (https://cdn-shop.adafruit.com/datasheets/WS2812.pdf), [Neopixel](https://www.adafruit.com/category/168) and 
 compatible devices)
   * Buzzer (with tone control: constant, period and intermittent sound. Single or dual frequency)
