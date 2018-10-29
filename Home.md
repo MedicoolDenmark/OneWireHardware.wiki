@@ -4,7 +4,7 @@ This repository contains documentation on a planned range of low cost networking
 
 ## Supporting other network types
 
-The hardware design allows Slave device hardware to be adapted to work as slaves on other (similar) network types via a small network adapter PCB that includes a connector (pin header, Modular (RJ), screw terminal block or similar) to the network wiring. It should be noted, however, that a change of network connection hardware would also require a change to the firmware to support the network protocol.
+The hardware design allows most slave device modules to be adapted to work as slaves on other (similar) network types by changing the adapter plug-in (PCB) that includes a connector (pin header, Modular (RJ), screw terminal block or similar) to the network wiring. It should be noted, however, that a change of network connection hardware will also require a change to the firmware to support the network protocol.
 
 Network adapters for these networks are being considered.
 * [RS485 Modbus](http://www.yoctopuce.com/EN/article/a-quick-tutorial-on-rs485-and-modbus)
