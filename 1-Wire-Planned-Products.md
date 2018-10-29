@@ -52,7 +52,8 @@ The 1-Wire I/O Slave devices will potentially have all these features:
   * [SIMAT Electronic Projects 1-Wire Hub version 3](http://www.simat.org.uk/1whubv3.html) 
   * [OWFS Hubs](http://owfs.org/index.php?page=hubs) 
 * __1-Wire to I2C (TWI) gateway__  
-  Allows a 1-Wire master to control I2C Slave devices. Provides the ability to control I2C devices (sensors, AD converters etc) located far away from a (1-Wire Master) host.
+  Allows a 1-Wire master to control I2C Slave devices. Provides the ability to control I2C devices (sensors, AD converters etc) located far away from a (1-Wire Master) host.  
+  A similar bridge product (now retired): [1-Wire to Qwiic Bridge - DS28E17](https://www.sparkfun.com/products/retired/14291)
 * __I2C (TWI) to 1-Wire gateway__  
   Allows an I2C master to control 1-Wire slave devices
 * __Galvanically Isolated 1-Wire bridge__  
