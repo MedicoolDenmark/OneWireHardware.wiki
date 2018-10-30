@@ -30,7 +30,7 @@ The proposed pinout for the RJ45 connector is:
 
 | RJ45 Pin | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | :-- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| **[TIA/EIA-568](https://en.wikipedia.org/wiki/TIA/EIA-568) T568B cable color** | orange/white | orange | green/white | blue | blue/white | green | brown/white | brown |
+| **[TIA/EIA-568](https://en.wikipedia.org/wiki/TIA/EIA-568) T568B cable color** | orange/ white | orange | green/ white | blue | blue/ white | green | brown/ white | brown |
 | **Cable pairs** | 2 | 2 | 3 | 1 | 1 | 3 | 4 | 4 |
 | Signal | Regulated Power Return (Ground) | Regulated +5VDC (<50MA) | NC | One Wire Data | One Wire Return | NC | +12VDC (<200ma) | 12V Return (GND) |
 | ID | PWR_RTN | PWR_VCC | - | OWIO | OWRTN | - | VRAW | VRAW_RTN | 
