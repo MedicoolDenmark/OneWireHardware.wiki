@@ -34,8 +34,9 @@ The proposed pinout for the RJ45 connector is:
 | **Cable pairs** | 2 | 2 | 3 | 1 | 1 | 3 | 4 | 4 |
 | Signal | Regulated Power Return (Ground) | Regulated +5VDC (<50MA) | NC | One Wire Data | One Wire Return | NC | +12VDC (<200ma) | 12V Return (GND) |
 | ID | PWR_RTN | PWR_VCC | - | OWIO | OWRTN | - | VRAW | VRAW_RTN | 
-| Status | Optional 1 | Optional 1 | - | Mandatory | Mandatory | - | Optional 2 | Optional 2 |
+| Status | Opt 1 | Opt 1 | - | Mand | Mand | - | Opt 2 | Opt 2 |
 
+1. NC: Not Connected
 1. Source: A Guide to the 1WRJ45 Standard
 
 ### Cross-plugging Ethernet and 1-Wire networks when using RJ45 connectors
