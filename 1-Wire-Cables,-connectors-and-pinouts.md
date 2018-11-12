@@ -24,6 +24,13 @@ The proposed pinout for the RJ12/RJ11 connector is:
 
 It is evident from the above standard, that RJ11 connectors and/or wiring, with only 4 connected wires, can *only* be used for networks exclusively populated with parasitic powered 1-Wire slave nodes.
 
+The only current 1-Wire offering from Maxim (formerly Dallas) using an RJ11/RJ12 connector is the [DS9490R USB to 1-Wire Adapter](https://datasheets.maximintegrated.com/en/ds/DS9490-DS9490R.pdf). The pinout of the RJ12 socket (mislabelled as RJ11), is:
+
+| RJ12 Pin | 1 | 2 | 3 | 4 | 5 | 6 |
+| :-- | :-: | :-: | :-: | :-: | :-: | :-: |
+| Signal Name| VDD | GND | OW | GND_OW | SUSO | N.C. |
+| Description | 5VDC Output | Power Ground | 1-Wire Data | 1-Wire Return | USB Suspend Output | No Connection |
+
 ## Using RJ45 connectors and RJ45 wiring
 
 The proposed pinout for the RJ45 connector is:
