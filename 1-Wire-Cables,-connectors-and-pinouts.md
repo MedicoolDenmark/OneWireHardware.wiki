@@ -31,6 +31,8 @@ The only current 1-Wire offering from Maxim (formerly Dallas) using an RJ11/RJ12
 | Signal Name| VDD | GND | OW | GND_OW | SUSO | N.C. |
 | Description | 5VDC Output | Power Ground | 1-Wire Data | 1-Wire Return | USB Suspend Output | No Connection |
 
+A similar pinout (without the SUSO signal) is used by [DS2484 I2C to 1-Channel OneWire Master Breakout](https://www.tindie.com/products/closedcube/ds2484-i2c-to-1-channel-onewire-master-breakout/).
+
 ## Using RJ45 connectors and RJ45 wiring
 
 The proposed pinout for the RJ45 connector is:
